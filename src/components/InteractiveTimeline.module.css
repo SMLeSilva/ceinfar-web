@@ -1,0 +1,159 @@
+.premiumTimeline {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 4rem 0;
+}
+
+.line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 20px;
+  width: 4px;
+  background: linear-gradient(to bottom, transparent, var(--color-accent), transparent);
+  border-radius: 4px;
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 6rem;
+  padding-left: 60px;
+}
+
+.timelineItem:last-child {
+  margin-bottom: 0;
+}
+
+.dot {
+  position: absolute;
+  left: 10px;
+  top: 40px;
+  width: 24px;
+  height: 24px;
+  background: var(--color-accent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 8px var(--bg-surface), 0 0 0 14px rgba(0, 210, 211, 0.15);
+  z-index: 2;
+}
+
+.dotYear {
+  display: none;
+}
+
+.content {
+  background: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s ease;
+}
+
+.content:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 280px;
+  position: relative;
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.content:hover .imageWrapper img {
+  transform: scale(1.08);
+}
+
+.textWrapper {
+  padding: 3rem;
+  position: relative;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--color-primary);
+  color: #fff;
+  font-family: var(--font-outfit);
+  font-weight: 700;
+  padding: 0.5rem 1.2rem;
+  border-radius: 20px;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.textWrapper h3 {
+  font-family: var(--font-outfit);
+  font-size: 1.8rem;
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.textWrapper p {
+  font-family: var(--font-inter);
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+@media (min-width: 900px) {
+  .line {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .timelineItem {
+    width: 50%;
+    padding-left: 0;
+    padding-right: 60px;
+  }
+  
+  .timelineItem.right {
+    margin-left: 50%;
+    padding-right: 0;
+    padding-left: 60px;
+  }
+  
+  .dot {
+    left: auto;
+    right: -12px;
+  }
+  
+  .timelineItem.right .dot {
+    left: -12px;
+    right: auto;
+  }
+  
+  .dotYear {
+    display: block;
+    position: absolute;
+    top: -2px;
+    font-family: var(--font-outfit);
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    white-space: nowrap;
+  }
+  
+  .timelineItem.left .dotYear {
+    right: 50px;
+  }
+  
+  .timelineItem.right .dotYear {
+    left: 50px;
+  }
+  
+  .badge {
+    display: none; /* Hide badge on desktop since it's floating near the dot */
+  }
+}

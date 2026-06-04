@@ -1,0 +1,7 @@
+.counter {
+  font-family: var(--font-outfit);
+  font-size: 3.5rem;
+  color: var(--color-accent);
+  margin-bottom: 0.5rem;
+  font-weight: 800;
+}

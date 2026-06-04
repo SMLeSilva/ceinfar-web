@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "slug": "inauguracao-novo-polo",
+    "title": "Ceinfar inaugura novo polo de inovação em biotecnologia",
+    "excerpt": "O novo centro expande as capacidades de pesquisa genômica e visa acelerar a descoberta de novos medicamentos.",
+    "content": "A Ceinfar tem o orgulho de anunciar a inauguração de seu novo polo de biotecnologia. Com mais de 5.000 metros quadrados dedicados exclusivamente a laboratórios nível NB-3, o espaço já se encontra plenamente operacional.\r\n\r\nA expansão faz parte do plano diretor de pesquisa de 2026, com foco direto no desenvolvimento de novos nanomateriais aplicados à medicina.\r\n\r\nO presidente da instituição afirmou que 'este marco não é apenas físico, mas um salto imensurável para a ciência nacional.'",
+    "date": "2026-04-27T10:00:00.000Z",
+    "imageUrl": "https://images.unsplash.com/photo-1581093588401-fbb62a02f120?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "category": "Institucional",
+    "author": "Diretoria Ceinfar",
+    "tags": [
+      "Inauguração",
+      "Biotecnologia",
+      "PoloNB3"
+    ],
+    "additionalImages": [
+      "https://images.unsplash.com/photo-1579154273821-36199a463567?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  {
+    "id": "2",
+    "slug": "descoberta-nanomedicina",
+    "title": "Nova descoberta em Nanomedicina atinge resultados impressionantes",
+    "excerpt": "A equipe de Química Computacional publicou um paper que promete revolucionar a entrega de drogas.",
+    "content": "Pesquisadores da Ceinfar, em parceria internacional com o MIT, publicaram esta semana na revista Nature um artigo detalhando uma nova estrutura molecular nano-baseada.\n\nEsta estrutura é capaz de identificar células anômalas com 99% de precisão antes de liberar o princípio ativo. O coordenador do projeto ressalta que os ensaios clínicos da fase 1 começarão no próximo semestre.\n\nA pesquisa reforça o compromisso da instituição com a aplicação rápida e eficaz da ciência pura.",
+    "date": "2026-04-20T14:30:00.000Z",
+    "imageUrl": "/uploads/news-nanomedicine.png",
+    "category": "Pesquisa",
+    "author": "Dr. Helena Carvalho",
+    "tags": [
+      "Nanomedicina",
+      "Science",
+      "Nature"
+    ],
+    "additionalImages": [
+      "https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  {
+    "id": "3",
+    "slug": "parceria-estrategica-industria",
+    "title": "Ceinfar firma parceria histórica com conglomerado industrial",
+    "excerpt": "Acordo de 10 anos garantirá investimento na casa dos bilhões para projetos de Biotecnologia Verde.",
+    "content": "Um acordo estratégico inédito foi assinado hoje entre a Ceinfar e um dos maiores conglomerados industriais do hemisfério sul. O objetivo é criar a maior biblioteca viva de princípios ativos vegetais do mundo.\n\nCom financiamento garantido pelos próximos 10 anos, a iniciativa vai mapear, com uso intenso de IA, milhares de compostos, com foco principal na sustentabilidade.\n\n'Nossa capacidade de gerar soluções que a indústria realmente pode e quer adotar nunca foi tão forte', comentou a diretora executiva.",
+    "date": "2026-04-10T09:15:00.000Z",
+    "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "category": "Inovação",
+    "author": "Depto. Comercial",
+    "additionalImages": [
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  {
+    "id": "4",
+    "slug": "premio-pesquisador-ano",
+    "title": "Pesquisador da Ceinfar recebe prêmio internacional de inovação",
+    "excerpt": "Reconhecimento global para o Dr. Roberto Mendes por seu trabalho pioneiro em bio-nanotecnologia.",
+    "content": "O Dr. Roberto Mendes foi laureado com o prêmio Global Innovation Award em Genebra. Seu trabalho foca no uso de materiais biodegradáveis para próteses inteligentes.\n\nA Ceinfar continua investindo em seus talentos humanos, provando que a excelência brasileira compete de igual para igual no cenário mundial.",
+    "date": "2026-03-25T11:00:00.000Z",
+    "imageUrl": "/uploads/news-award.png",
+    "category": "Prêmios",
+    "author": "Assessoria de Imprensa",
+    "additionalImages": []
+  },
+  {
+    "id": "5",
+    "slug": "simposio-internacional-farmacos",
+    "title": "Ceinfar sediará o Simpósio Internacional de Novos Fármacos",
+    "excerpt": "Evento reunirá as mentes mais brilhantes da indústria farmacêutica global em outubro.",
+    "content": "Pela primeira vez em solo nacional, o Simpósio Internacional de Novos Fármacos será sediado pela Ceinfar. Esperamos mais de 2.000 delegados de 40 países diferentes.\n\nAs inscrições abrem no próximo mês através do portal oficial do evento.",
+    "date": "2026-03-15T16:00:00.000Z",
+    "imageUrl": "/uploads/news-symposium.png",
+    "category": "Eventos",
+    "author": "Comitê Organizador",
+    "additionalImages": [
+      "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  {
+    "id": "6",
+    "slug": "investimento-tecnologia-ia",
+    "title": "Novos servidores de IA chegam ao laboratório de Química Computacional",
+    "excerpt": "A infraestrutura de processamento da Ceinfar agora é uma das 10 maiores do país.",
+    "content": "Com a chegada do novo cluster de GPU de última geração, a Ceinfar triplica sua capacidade de simulação molecular. Isso permitirá prever o comportamento de proteínas complexas em segundos.\n\nEste investimento é fundamental para manter a liderança em pesquisa assistida por computador.",
+    "date": "2026-03-05T08:30:00.000Z",
+    "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+    "category": "Tecnologia",
+    "author": "TI Estratégica",
+    "additionalImages": [
+      "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+    ]
+  },
+  {
+    "id": "7",
+    "slug": "publicacao-cientifica-cancer",
+    "title": "Artigo sobre combate ao câncer de pâncreas ganha destaque na Science",
+    "excerpt": "Nova terapia alvo-molecular desenvolvida no Brasil apresenta avanços significativos.",
+    "content": "A prestigiada revista Science publicou hoje os resultados da fase pré-clínica de uma nova droga biossimilar desenvolvida integralmente nos laboratórios da Ceinfar.\n\nA terapia utiliza um mecanismo único de bloqueio enzimático, específico para células tumorais de alta agressividade.",
+    "date": "2026-02-20T10:00:00.000Z",
+    "imageUrl": "/uploads/news-cancer.png",
+    "category": "Pesquisa",
+    "author": "Dr. Helena Carvalho",
+    "additionalImages": [
+      "https://images.unsplash.com/photo-1532187863486-abf9d397195a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
+    ]
+  }
+]
